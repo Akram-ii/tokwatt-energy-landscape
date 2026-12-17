@@ -1,0 +1,10 @@
+# Core notebook dependencies
+numpy>=2.0
+pandas>=2.2
+plotly>=6.0
+
+# Interactive Panel dashboard
+panel>=1.11
+
+# Notebook runtime
+jupyter>=1.0
